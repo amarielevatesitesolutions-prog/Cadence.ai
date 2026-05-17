@@ -1,0 +1,139 @@
+{
+  "theme": "LIGHT",
+  "archetype": "4 (Swiss & High-Contrast)",
+  "vibe": "Light, clean editorial look with bold typography. Authority, clarity, function-first, with bold typography and generous spacing.",
+  "colors": {
+    "background_primary": "#FFFFFF",
+    "background_secondary": "#F5F5F7",
+    "text_primary": "#0A0A0A",
+    "text_secondary": "#4B4B4B",
+    "accent_primary": "#0055FF",
+    "accent_hover": "#0044CC",
+    "border_color": "#E5E7EB",
+    "success": "#10B981"
+  },
+  "typography": {
+    "heading_font": "Outfit",
+    "body_font": "Plus Jakarta Sans",
+    "hierarchy": {
+      "h1": "text-5xl sm:text-6xl lg:text-7xl font-bold tracking-tighter leading-none text-[#0A0A0A]",
+      "h2": "text-4xl sm:text-5xl font-bold tracking-tight leading-none text-[#0A0A0A]",
+      "h3": "text-2xl sm:text-3xl font-semibold tracking-tight text-[#0A0A0A]",
+      "h4": "text-xl font-medium tracking-tight text-[#0A0A0A]",
+      "body": "text-base lg:text-lg leading-relaxed text-[#4B4B4B]",
+      "overline": "text-xs sm:text-sm font-bold uppercase tracking-[0.2em] text-[#0055FF]"
+    }
+  },
+  "spacing_and_layout": {
+    "philosophy": "Generous Spacing. Use 2-3x more spacing than typical designs. p-12, p-16, p-24 for sections.",
+    "grid_mode": "Mode A: The Tetris Grid for Hero and Features. Mode B: Control Room Grid for Pricing.",
+    "alignment": "Optical alignment over geometrical. Left-align dense content and paragraphs.",
+    "container_radius": "Sharp edges (0px) or subtle roundness (max 8px).",
+    "surface_strategy": "Grid Borders (The Technical Look) - expose the skeleton. Use pure HTML + Tailwind CSS for structure, avoid rigid pre-built wrappers."
+  },
+  "components": {
+    "navigation": {
+      "style": "Glassmorphism (Crystal/Apple Variant)",
+      "classes": "sticky top-0 z-50 backdrop-blur-xl bg-white/70 border-b border-black/10 shadow-sm"
+    },
+    "buttons": {
+      "primary": "bg-[#0055FF] text-white hover:bg-[#0044CC] rounded-none px-8 py-4 font-semibold transition-all duration-300",
+      "secondary": "bg-transparent text-[#0A0A0A] border border-[#0A0A0A] hover:bg-[#0A0A0A] hover:text-white rounded-none px-8 py-4 font-semibold transition-all duration-300"
+    },
+    "cards": {
+      "style": "Flat background, 1px subtle border, no shadow by default. Hover: Slight lift, subtle shadow, border color darkens.",
+      "classes": "bg-white border border-[#E5E7EB] rounded-none md:rounded-lg p-8"
+    },
+    "forms": {
+      "style": "Heavily customized Shadcn UI. Sharp corners, high contrast focus states.",
+      "input_classes": "border-black/20 focus:border-[#0055FF] focus:ring-1 focus:ring-[#0055FF] rounded-none bg-transparent"
+    }
+  },
+  "sections": [
+    {
+      "name": "Header",
+      "description": "Sticky nav with Logo, Links (How it Works, Features, Pricing, FAQ), and CTA (Join Waitlist). Glassmorphism effect."
+    },
+    {
+      "name": "Hero",
+      "description": "Asymmetrical layout. Massive H1 on the left. High-quality fitness tech image on the right. Overline: 'THE AI OPERATIONS LAYER'. Subtitle explaining Speed-to-Lead and Recovery Adjuster."
+    },
+    {
+      "name": "Integrations Strip",
+      "description": "Infinite slow marquee using react-fast-marquee. 'WORKS WITH YOUR ECOSYSTEM'. Logos: Apple Health, Oura, WhatsApp, SMS."
+    },
+    {
+      "name": "How it Works",
+      "description": "Editorial 2-step layout. Step 1: Speed-to-Lead (AI agent chat UI mockup or text). Step 2: Recovery Adjuster (Wearable data sync visuals)."
+    },
+    {
+      "name": "Feature Highlights",
+      "description": "Bento Grid layout showcasing specific features. Use images and bold typography to explain value props."
+    },
+    {
+      "name": "Testimonials",
+      "description": "Minimalist text quotes with athletic portrait images. Clean, editorial typography."
+    },
+    {
+      "name": "Pricing",
+      "description": "Early-bird offer table. Use 'Grid Borders' style. High contrast highlight for the primary plan."
+    },
+    {
+      "name": "FAQ",
+      "description": "Shadcn Accordion. Clean, left-aligned, prominent borders between items."
+    },
+    {
+      "name": "Join Waitlist Form",
+      "description": "Contact form using Shadcn Forms. Fields: Name, Email, Business Type (Select), Monthly Leads Volume (Select). Bold CTA button."
+    },
+    {
+      "name": "Footer",
+      "description": "Massive spacing (py-24). Dark background (Contrast Shift: bg-[#0A0A0A] text-white). Large 'PULSEFLOW AI' brand text."
+    }
+  ],
+  "media": {
+    "images": [
+      {
+        "category": "hero",
+        "description": "Trainer using tablet in boutique gym.",
+        "url": "https://images.unsplash.com/photo-1745872708309-98f3f13bb842?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2MjJ8MHwxfHNlYXJjaHwyfHxib3V0aXF1ZSUyMGd5bSUyMHRyYWluZXIlMjB0YWJsZXR8ZW58MHx8fHwxNzc5MDI0NjUwfDA&ixlib=rb-4.1.0&q=85"
+      },
+      {
+        "category": "feature_wearable",
+        "description": "Close up of a fitness smartwatch.",
+        "url": "https://images.unsplash.com/photo-1690016424217-03f4d9427a6a?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2MDV8MHwxfHNlYXJjaHwyfHxmaXRuZXNzJTIwc21hcnR3YXRjaCUyMHdvcmtvdXR8ZW58MHx8fHwxNzc5MDI0NjUwfDA&ixlib=rb-4.1.0&q=85"
+      },
+      {
+        "category": "testimonial_1",
+        "description": "Athletic woman smiling.",
+        "url": "https://images.unsplash.com/photo-1623605931891-d5b95ee98459?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMzV8MHwxfHNlYXJjaHwxfHxhdGhsZXRpYyUyMHBvcnRyYWl0JTIwc21pbGluZ3xlbnwwfHx8fDE3NzkwMjQ2NTB8MA&ixlib=rb-4.1.0&q=85"
+      },
+      {
+        "category": "testimonial_2",
+        "description": "Athletic person smiling.",
+        "url": "https://images.unsplash.com/photo-1692197174597-1d85555c9b33?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMzV8MHwxfHNlYXJjaHwyfHxhdGhsZXRpYyUyMHBvcnRyYWl0JTIwc21pbGluZ3xlbnwwfHx8fDE3NzkwMjQ2NTB8MA&ixlib=rb-4.1.0&q=85"
+      }
+    ],
+    "icons": {
+      "library": "lucide-react",
+      "instructions": "Use lucide-react for standard UI icons. For integration logos (Apple Health, WhatsApp, SMS, Oura), use text labels combined with lucide icons if specific brand logos are missing, or simple SVG imports if necessary. Keep the aesthetic sharp and monochrome."
+    }
+  },
+  "animation_and_motion": {
+    "library": "framer-motion",
+    "global_rules": "Minimalist micro-interactions. Respect prefers-reduced-motion.",
+    "hover_states": "Buttons and cards must have visible hover states (e.g., -translate-y-1, subtle shadow, text color change).",
+    "scroll_effects": "Use react-fast-marquee for the integrations strip. Smooth entrance animations for sections using Framer Motion."
+  },
+  "testing": {
+    "attributes": "All interactive and key informational elements MUST include data-testid attribute (kebab-case, role-based)."
+  },
+  "instructions_to_main_agent": [
+    "Ensure the fonts (Outfit and Plus Jakarta Sans) are imported via Google Fonts in index.html.",
+    "Install and use framer-motion and react-fast-marquee.",
+    "Use raw HTML/Tailwind for the Hero and Features layouts to maintain the asymmetrical editorial grid. Do not rely heavily on generic Shadcn layout wrappers for these sections.",
+    "Use Shadcn UI for the Waitlist Form (Input, Select, Form, Button) and FAQ (Accordion). Customize them to match the sharp, high-contrast editorial theme.",
+    "Ensure contrast ratios are met, especially when placing text over any images (use gradient overlays if necessary).",
+    "Adhere to the exact spacing utilities (p-12, p-16, etc.) to maintain the 'generous spacing' philosophy."
+  ]
+}
