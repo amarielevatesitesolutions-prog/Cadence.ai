@@ -33,7 +33,7 @@ export default function Navbar() {
             <Activity className="h-4 w-4" strokeWidth={2.5} />
           </span>
           <span className="font-display font-bold tracking-tight text-[15px] text-[#0A0A0A]">
-            PULSEFLOW<span className="text-[#0055FF]">.</span>AI
+            CADENCE<span className="text-[#0055FF]">.</span>AI
           </span>
         </a>
 

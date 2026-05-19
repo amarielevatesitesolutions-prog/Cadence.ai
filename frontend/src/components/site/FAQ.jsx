@@ -16,7 +16,7 @@ const items = [
     a: "No. Every message and program change is logged in a coach inbox. You can require approval before sending, pause the agent per client, or take over a conversation instantly.",
   },
   {
-    q: "How does PulseFlow learn my voice?",
+    q: "How does Cadence learn my voice?",
     a: "During onboarding we ingest your past lead conversations, brand voice guide, and FAQ. The agent's responses are tuned per studio — and you can edit any reply template in plain English.",
   },
   {

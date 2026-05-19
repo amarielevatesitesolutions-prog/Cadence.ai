@@ -60,7 +60,7 @@ export default function Pricing() {
             </h2>
             <p className="mt-5 text-[#4B4B4B] lg:text-lg max-w-2xl leading-relaxed">
               The first 100 operators on the waitlist get founding pricing forever, white-glove onboarding,
-              and direct access to the team building PulseFlow.
+              and direct access to the team building Cadence.
             </p>
           </div>
         </div>

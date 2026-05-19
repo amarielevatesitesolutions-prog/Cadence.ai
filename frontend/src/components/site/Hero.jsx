@@ -40,7 +40,7 @@ export default function Hero() {
               transition={{ duration: 0.65, delay: 0.12 }}
               className="mt-7 max-w-xl text-base lg:text-lg leading-relaxed text-[#4B4B4B]"
             >
-              PulseFlow AI qualifies every lead in 60 seconds over SMS &amp; WhatsApp, and
+              Cadence AI qualifies every lead in 60 seconds over SMS &amp; WhatsApp, and
               automatically adjusts client workouts using Oura and Apple Health recovery
               data. Less admin. More members. Better results.
             </motion.p>
@@ -81,7 +81,7 @@ export default function Hero() {
             >
               <img
                 src={HERO_IMG}
-                alt="Trainer using PulseFlow AI on a tablet inside a boutique gym"
+                alt="Trainer using Cadence AI on a tablet inside a boutique gym"
                 className="w-full h-full object-cover"
                 data-testid="hero-image"
                 loading="eager"

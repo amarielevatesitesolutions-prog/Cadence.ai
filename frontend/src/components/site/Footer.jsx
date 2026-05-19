@@ -7,7 +7,7 @@ export default function Footer() {
       <div className="mx-auto max-w-7xl px-6 lg:px-10 pt-20 lg:pt-28 pb-12">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12">
           <div className="lg:col-span-7">
-            <div className="overline text-[#0055FF]">PulseFlow AI</div>
+            <div className="overline text-[#0055FF]">Cadence AI</div>
             <h3 className="mt-5 font-display text-5xl sm:text-6xl lg:text-7xl font-bold tracking-tighter leading-[0.95]">
               The operations<br />layer for boutique<br />fitness.
             </h3>
@@ -32,10 +32,10 @@ export default function Footer() {
               <Activity className="h-3.5 w-3.5" strokeWidth={2.5} />
             </span>
             <span className="font-display font-bold tracking-tight text-white">
-              PULSEFLOW<span className="text-[#0055FF]">.</span>AI
+              CADENCE<span className="text-[#0055FF]">.</span>AI
             </span>
           </div>
-          <div>© {new Date().getFullYear()} PulseFlow Systems Inc. Built for operators.</div>
+          <div>© {new Date().getFullYear()} Cadence Systems Inc. Built for operators.</div>
           <div className="flex items-center gap-5">
             <a href="#" className="hover:text-white">Privacy</a>
             <a href="#" className="hover:text-white">Terms</a>

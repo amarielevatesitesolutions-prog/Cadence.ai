@@ -12,7 +12,7 @@ export default function HowItWorks() {
             Two AI agents.<br />One unfair advantage.
           </h2>
           <p className="mt-6 text-base lg:text-lg text-[#4B4B4B] max-w-2xl leading-relaxed">
-            PulseFlow plugs into the tools you already use and runs two purpose-built agents
+            Cadence plugs into the tools you already use and runs two purpose-built agents
             in the background — so leads don't go cold and workouts always match how your clients feel today.
           </p>
         </div>
@@ -33,7 +33,7 @@ export default function HowItWorks() {
               Reply to every lead in under 60 seconds — in your voice.
             </h3>
             <p className="mt-5 text-[#4B4B4B] leading-relaxed">
-              Connect your lead forms, Instagram DMs and missed calls. PulseFlow texts back instantly
+              Connect your lead forms, Instagram DMs and missed calls. Cadence texts back instantly
               over SMS or WhatsApp, qualifies fit, handles objections, and books a trial straight into
               your calendar.
             </p>
@@ -75,7 +75,7 @@ export default function HowItWorks() {
               Workouts that match how your clients <em className="not-italic text-[#0055FF]">actually</em> feel.
             </h3>
             <p className="mt-5 text-[#4B4B4B] leading-relaxed">
-              PulseFlow reads HRV, sleep, and readiness from Oura, Apple Health and Whoop each morning
+              Cadence reads HRV, sleep, and readiness from Oura, Apple Health and Whoop each morning
               — then adjusts intensity, volume and recovery work automatically. Coaches review &amp;
               ship in one tap.
             </p>
@@ -154,7 +154,7 @@ function Bubble({ children, side, time, agent }) {
           {children}
         </div>
         <div className="text-[10px] text-[#4B4B4B] mt-1">
-          {agent && <span className="font-semibold text-[#0055FF] mr-1">PulseFlow</span>}
+          {agent && <span className="font-semibold text-[#0055FF] mr-1">Cadence</span>}
           {time}
         </div>
       </div>
